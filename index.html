@@ -2,25 +2,26 @@
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro de Clientes</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Gerenciador de Clientes</title>
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 
 <body>
-    <h1>Gerenciamento de Clientes</h1>
+    <h1>Cadastro de Clientes</h1>
 
     <form id="formCliente">
         <input type="text" id="nome" placeholder="Nome do cliente" required>
-        <input type="email" id="email" placeholder="Email" required>
+        <input type="email" id="email" placeholder="E-mail" required>
         <button type="submit">Cadastrar</button>
     </form>
 
-    <h2>Lista de Clientes</h2>
+    <div id="msg" class="msg" style="display:none"></div>
+
     <ul id="listaClientes"></ul>
 
-    <script src="script.js"></script>
+    <script type="module" src="./js/app.js"></script>
 </body>
 
 </html>
